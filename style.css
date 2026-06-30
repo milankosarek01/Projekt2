@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1a3a2a;
+  color: #CBD5E1;
+  line-height: 1.7;
+}
+
+/* NAVIGACE */
+header {
+  position: sticky;
+  top: 0;
+  background: #142e22;
+  border-bottom: 1px solid #2d5240;
+  z-index: 100;
+}
+
+nav {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: #3B82F6;
+  text-decoration: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #93C5FD;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* HERO */
+.hero {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 6rem 2rem 4rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #93C5FD;
+}
+
+/* SEZNAM ČLÁNKŮ */
+.clanky {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 2rem 6rem;
+}
+
+.clanek-karta {
+  display: block;
+  text-decoration: none;
+  background: #243d30;
+  border: 1px solid #2d5240;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.clanek-karta:hover {
+  border-color: #3B82F6;
+  transform: translateY(-2px);
+}
+
+.clanek-karta .datum {
+  font-size: 0.85rem;
+  color: #3B82F6;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.clanek-karta h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.clanek-karta p {
+  font-size: 0.95rem;
+  color: #93C5FD;
+}
+
+/* DETAIL ČLÁNKU */
+.clanek-obsah {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 2rem 6rem;
+}
+
+.clanek-obsah .datum {
+  font-size: 0.85rem;
+  color: #3B82F6;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.clanek-obsah h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+}
+
+.clanek-obsah p {
+  font-size: 1.05rem;
+  color: #CBD5E1;
+  margin-bottom: 1.5rem;
+}
+
+.clanek-obsah h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 2.5rem 0 1rem;
+}
+
+.zpet {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: #93C5FD;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.zpet:hover {
+  color: #ffffff;
+}
+
+/* FOOTER */
+footer {
+  background: #142e22;
+  border-top: 1px solid #2d5240;
+  text-align: center;
+  padding: 2rem;
+  color: #93C5FD;
+  font-size: 0.85rem;
+}
